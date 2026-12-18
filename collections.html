@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Thread & Co. boutique collection.">
+  <title>Collections | Thread & Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="announcement">A little style goes a long way — discover your next favourite look.</div>
+    <div class="nav-wrap container">
+      <a class="brand" href="index.html" aria-label="Thread and Co. home">thread<span>&</span>co.</a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="collections.html">Collections</a>
+        <a href="index.html#about">Our story</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="collection-hero">
+      <div class="container">
+        <p class="eyebrow">THE THREAD & CO. EDIT</p>
+        <h1>Pieces for every<br><em>kind of day.</em></h1>
+        <p>Explore a considered mix of relaxed favourites and confident statement styles.</p>
+      </div>
+    </section>
+    <section class="collection-section container">
+      <div class="collection-toolbar">
+        <div><p class="eyebrow">OUR COLLECTION</p><h2>Shop the edit</h2></div>
+        <div class="filter-controls" role="group" aria-label="Filter collection by category">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All pieces</button>
+          <button class="filter-button" type="button" data-filter="essentials" aria-pressed="false">Essentials</button>
+          <button class="filter-button" type="button" data-filter="statement" aria-pressed="false">Statement</button>
+          <button class="filter-button" type="button" data-filter="accessories" aria-pressed="false">Accessories</button>
+        </div>
+      </div>
+      <p class="results-count" id="results-count" aria-live="polite">Showing 6 pieces</p>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="essentials">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=800&q=85" alt="Neutral relaxed outfit displayed on a model"><span>EVERYDAY</span></div>
+          <div class="product-info"><div><h3>The Easy Shirt</h3><p>Relaxed wardrobe staple</p></div><strong>GH₵ 180</strong></div>
+        </article>
+        <article class="product-card" data-category="statement">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=85" alt="Elegant statement outfit in a warm neutral colour"><span>NEW LOOK</span></div>
+          <div class="product-info"><div><h3>City Muse Dress</h3><p>Made for your moments</p></div><strong>GH₵ 320</strong></div>
+        </article>
+        <article class="product-card" data-category="accessories">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85" alt="Structured handbag photographed against a simple background"><span>THE DETAILS</span></div>
+          <div class="product-info"><div><h3>Everywhere Bag</h3><p>Your daily plus-one</p></div><strong>GH₵ 210</strong></div>
+        </article>
+        <article class="product-card" data-category="essentials">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=85" alt="Casual contemporary outfit with a simple top"><span>BEST LOVED</span></div>
+          <div class="product-info"><div><h3>Weekend Tee</h3><p>Simple, soft and versatile</p></div><strong>GH₵ 95</strong></div>
+        </article>
+        <article class="product-card" data-category="statement">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=800&q=85" alt="Fashion model wearing a bold tailored look"><span>MAKE AN ENTRANCE</span></div>
+          <div class="product-info"><div><h3>After Hours Set</h3><p>A little extra confidence</p></div><strong>GH₵ 285</strong></div>
+        </article>
+        <article class="product-card" data-category="accessories">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=85" alt="Classic sunglasses as a finishing fashion accessory"><span>FINISHING TOUCH</span></div>
+          <div class="product-info"><div><h3>Sunday Shades</h3><p>Sunshine-ready style</p></div><strong>GH₵ 120</strong></div>
+        </article>
+      </div>
+      <div class="collection-cta">
+        <p class="eyebrow">NEED A HAND?</p>
+        <h2>Not sure what to choose?</h2>
+        <p>Tell us what you're looking for and we'll help you find a look that feels right.</p>
+        <a class="button button-dark" href="index.html#contact">Get in touch <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand brand-light" href="index.html">thread<span>&</span>co.</a>
+      <p>Wear your story. © <span class="year"></span> Thread & Co.</p>
+      <a href="index.html">Back home ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
